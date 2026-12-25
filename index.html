@@ -15,38 +15,6 @@
      <!-- DaisyUI CDN -->
       <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-      <!-- tailwindcss configuration -->
-        <!-- <script>
-            tailwind.config = {
-                theme: {
-                    extend: {
-                        colors: {
-                            primary: 'rgb(139, 195, 74)',
-                            secondary: 'rgb(17, 17, 17)',
-                            body: 'rgb(248, 246, 243)',
-                            accent: 'rgb(106, 151, 57)',
-                            body_neutral: 'rgb(51, 51, 51)',
-                        },
-                        fontFamily: {
-                            Poppins: 'Poppins',
-                        },
-                        backgroundImage: {
-                            leaf: "url('./images/leaf01.png')",
-                            call_to_action: "url('./images/call.jpg')",
-                        },
-                    },
-                },
-            }
-        </script> -->
-
-      
-     <!-- <style>
-        .poppins-regular {
-  font-family: "Poppins", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-     </style> -->
      <style type="text/tailwindcss">
       @theme {
         --color-clifford: #da373d;        
@@ -70,7 +38,7 @@
         <!-- navbar section starts -->
         <nav class="navbar bg-base-100 w-11/12 mx-auto">
             <div class="navbar-start">
-                <a class="w-28 md:w-32 lg:w-36"><img src="images/logo.svg" alt="logo"></a>
+                <a href="#" class="w-28 md:w-32 lg:w-36"><img src="images/logo.svg" alt="logo"></a>
             </div>
             <div class="navbar-center hidden lg:flex">
                 <ul class="menu menu-horizontal px-1 text-lg font-medium">
@@ -82,7 +50,7 @@
                 </ul>
             </div>
             <div class="navbar-end text-lg font-medium">
-                <a href="#" class="flex items-center gap-2 text-organic-accent"><span>$10.00</span><i class="fa-solid fa-cart-shopping"></i></a>
+                <a href="#" class="flex items-center gap-2 text-organic-accent font-semibold"><span>$10.00</span><i class="fa-solid fa-cart-shopping"></i></a>
                 <a href="#" class="mx-5"><i class="fa-solid fa-user text-organic-secondary"></i></a>
                 <div class="dropdown">
                     <div tabindex="0" role="button" class="btn bg-organic-primary lg:hidden">
@@ -102,16 +70,16 @@
         </nav>
         <!-- Banner section starts -->
          <section class="bg-[url(images/leaf01.png)] bg-no-repeat bg-bottom-right">
-            <div class="border-4 border-cyan-300 w-full h-full bg-organic-body/90 pt-4 pb-10 md:py-14 lg:py-28">
-                <div class="flex lg:flex-row flex-col items-center md:w-9/12 mx-auto md:gap-10 lg:gap-20">
+            <div class="w-full h-full bg-organic-body/90">
+                <div class="flex md:flex-row flex-col items-center lg:w-9/12 mx-auto md:gap-10 lg:gap-20 pt-4 pb-10 md:py-28">
                     <div class="flex-1">
                         <img src="images/bannerbg.png" alt="banner" width="634" height="543">
                     </div>
-                    <div class="flex-1 text-center lg:text-left">
+                    <div class="flex-1 text-center md:text-left">
                         <h4 class="md:text-lg lg:text-xl font-semibold my-5">Best Quality Products</h4>
-                        <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold">Join The Organic Movement!</h1>
+                        <h1 class="text-3xl md:text-4xl lg:text-6xl font-bold">Join The Organic Movement!</h1>
                         <p class="text-organic-body_neutral my-5">The Organic Store is an online store providing organic products to the consumers.</p>
-                        <button class="btn bg-organic-accent text-white py-6 px-8">
+                        <button class="btn bg-organic-accent hover:bg-organic-primary text-white py-6 px-8">
                             <i class="fa-solid fa-cart-shopping"></i> shop now
                         </button>
                     </div>
